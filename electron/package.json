@@ -1,0 +1,17 @@
+{
+  "name": "korol-shahmaty-3d",
+  "productName": "Королевские шахматы 3D",
+  "version": "1.1.1",
+  "description": "Шахматы 3D с трассировкой лучей и Rust-движком (WebAssembly)",
+  "main": "main.js",
+  "author": "Sashamine13-a11y",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-packager . KorolShahmaty3D --platform=win32 --arch=x64 --out=dist --overwrite --app-version=1.1.1 --app-bundle-id=io.github.sashamine13a11y.chess3d --ignore=\"dist\" --ignore=\"npm-install.log\" --ignore=\"build-icon.py\" --ignore=\"package.log\""
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "@electron/packager": "^18.3.6"
+  }
+}
